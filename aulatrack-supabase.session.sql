@@ -1,2 +1,2 @@
-SELECT * FROM estudiantes;
+SELECT * FROM usuarios;
 
