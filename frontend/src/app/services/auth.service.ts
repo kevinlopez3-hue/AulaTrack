@@ -1,4 +1,3 @@
-
 import { Injectable, computed, inject, signal } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Router } from '@angular/router';
@@ -32,8 +31,7 @@ export class AuthService {
 
   getToken() { return this.token(); }
 
-  // Leer "exp" solo sirve para no mostrar pantallas con un token vencido.
-  // La seguridad real la decide siempre el backend.
+
   private expirado(t: string): boolean {
     try {
       const payload = JSON.parse(atob(t.split('.')[1].replace(/-/g, '+').replace(/_/g, '/')));

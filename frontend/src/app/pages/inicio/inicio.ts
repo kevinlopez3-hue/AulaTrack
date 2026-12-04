@@ -1,4 +1,3 @@
-// src/app/pages/inicio/inicio.ts
 import { Component } from '@angular/core';
 import { RouterLink } from '@angular/router';
 

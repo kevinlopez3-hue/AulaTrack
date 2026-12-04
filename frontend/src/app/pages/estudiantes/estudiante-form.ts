@@ -1,4 +1,3 @@
-// src/app/pages/estudiantes/estudiante-form.ts
 import { Component, inject, signal } from '@angular/core';
 import { FormBuilder, ReactiveFormsModule, Validators } from '@angular/forms';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
@@ -91,7 +90,7 @@ export class EstudianteFormPage {
     peticion.subscribe({
       next: () => this.router.navigate(['/estudiantes'], { queryParams: { ok: this.id ? 'actualizado' : 'creado' } }),
       error: (err) => {
-        // Errores por campo que vienen del backend (400 o 409)
+        
         const campos = err.error?.campos as Record<string, string> | undefined;
         if (campos) {
           for (const [campo, msg] of Object.entries(campos)) {
